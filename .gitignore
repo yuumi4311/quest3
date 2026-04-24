@@ -1,0 +1,67 @@
+# =========================
+
+# Unity
+
+# =========================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# Asset metadata cache
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Unity cache
+
+*.apk
+*.aab
+
+# =========================
+
+# Python
+
+# =========================
+
+venv/
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+
+#.ipynb_checkpoints/
+
+# =========================
+
+# OS / Editor
+
+# =========================
+
+.DS_Store
+.vscode/
+.idea/
+
+# =========================
+
+# Logs / Data（ここ重要）
+
+# =========================
+
+*.log
+log.csv
+data/
